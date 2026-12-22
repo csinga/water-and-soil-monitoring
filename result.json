@@ -1,0 +1,10 @@
+{
+  "valid": 5,
+  "excluded": 1,
+  "new_water_m2": 1800,
+  "lost_water_m2": 900,
+  "net_water_m2": 900,
+  "stable_land_mean_ndmi_change": -0.3852,
+  "field_agreement": 1,
+  "checks": 5
+}

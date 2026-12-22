@@ -1,0 +1,86 @@
+{
+  "water_cutoff": 0.15,
+  "resolution_m": 30,
+  "pixels": [
+    {
+      "id": 0,
+      "before": [
+        0.09,
+        0.5,
+        0.23
+      ],
+      "after": [
+        0.35,
+        0.04,
+        0.02
+      ],
+      "field_water": true
+    },
+    {
+      "id": 1,
+      "before": [
+        0.09,
+        0.5,
+        0.23
+      ],
+      "after": [
+        0.09,
+        0.32,
+        0.33
+      ],
+      "field_water": false
+    },
+    {
+      "id": 2,
+      "before": [
+        0.35,
+        0.04,
+        0.02
+      ],
+      "after": [
+        0.09,
+        0.5,
+        0.23
+      ],
+      "field_water": false
+    },
+    {
+      "id": 3,
+      "before": null,
+      "after": [
+        0.35,
+        0.04,
+        0.02
+      ],
+      "field_water": null
+    },
+    {
+      "id": 4,
+      "before": [
+        0.09,
+        0.32,
+        0.33
+      ],
+      "after": [
+        0.35,
+        0.04,
+        0.02
+      ],
+      "field_water": true
+    },
+    {
+      "id": 5,
+      "before": [
+        0.35,
+        0.04,
+        0.02
+      ],
+      "after": [
+        0.35,
+        0.04,
+        0.02
+      ],
+      "field_water": true
+    }
+  ]
+}
